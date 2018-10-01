@@ -9,17 +9,17 @@ Let's get started with our objective what we'll build?
 We will develop a simple Registration Login Module using Spring Boot 2 Spring MVC Spring Security Hibernate 5 Thymeleaf MySQL. We validate the user registration fields with hibernate validator annotations and a custom field matching validator to validate if the email and/or password fields match. We will create Role-based Spring security with a MySQL database.
 
 ## 2. Tools and Technologies Used
-Spring Boot - 2.0.4.RELEASE
-JDK - 1.8 or later
-Spring Framework - 5.0.8 RELEASE
-Hibernate - 5.2.17. Final
-Maven - 3.2+
-IDE - Eclipse or Spring Tool Suite (STS)
-Tomcat - 8.5+
-Thymeleaf - 3.0.9 RELEASE
-Bootstrap - 3.3.7
-JQuery - 3.2.1
-MySQL - 5.1.46
+* Spring Boot - 2.0.4.RELEASE
+* JDK - 1.8 or later
+* Spring Framework - 5.0.8 RELEASE
+* Hibernate - 5.2.17. Final
+* Maven - 3.2+
+* IDE - Eclipse or Spring Tool Suite (STS)
+* Tomcat - 8.5+
+* Thymeleaf - 3.0.9 RELEASE
+* Bootstrap - 3.3.7
+* JQuery - 3.2.1
+* MySQL - 5.1.46
 
 ## 3. Creating and Importing a Project
 There are many ways to create a Spring Boot application. The simplest way is to use Spring Initializr at http://start.spring.io/, which is an online Spring Boot application generator.
