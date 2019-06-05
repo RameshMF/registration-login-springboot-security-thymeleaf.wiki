@@ -1,4 +1,21 @@
-Spring Security has its own taglib which provides basic support for accessing security information and applying security constraints in JSPs.
+Spring Security has its own spring-security-taglibs library, which provides basic support for accessing security information and applying security constraints in JSPs.
+
+
+# Maven Dependencies
+First of all, let’s add the spring-security-taglibs dependency to our pom.xml:
+```xml
+<dependency>
+    <groupId>org.springframework.security</groupId>
+    <artifactId>spring-security-taglibs</artifactId>
+    <version>5.1.5.RELEASE</version>
+</dependency>
+```
+# Declaring the Taglibs
+Now, before we can use the tags, we need to import the taglib at the top of our JSP file:
+```jsp
+<%@ taglib prefix="sec" uri="http://www.springframework.org/security/tags" %>
+```
+After adding this, we’ll be able to specify Spring Security’s tags with the sec prefix.
 
 # Get Spring Security Principal or User in JSP
 The currently authenticated principal or user can access in JSP pages, by leveraging the spring security taglib support. First, we need to define the tag in the page:
