@@ -48,7 +48,7 @@ public class MyUserDetailsService implements UserDetailsService {
 So we can easily access principle in JSP. Note that the principal refers to your UserDetails object, if you inspect that object the roles are stored under public Collection<GrantedAuthority> getAuthorities() { .. }.
 
 # Access Role in JSP using Spring Security
-Spring provides a Spring Security Taglibs library, this library provides basic support for accessing security information and applying security constraints in JSPs.
+Spring Security has its own spring-security-taglibs library, which provides basic support for accessing security information and applying security constraints in JSPs.
 
 Follow below setps to get access role in JSP using spring security.
 
