@@ -1,5 +1,7 @@
 Thymeleaf is a modern, server-side web templating engine, with good integration with the Spring MVC framework. Let’s see how to access the currently authenticated principal in a page with Thymeleaf engine.
 
+# Get Spring Security Principal or User in Thymeleaf
+
 First, we need to add the thymeleaf-spring5 and the thymeleaf-extras-springsecurity5 dependencies to integrate Thymeleaf with Spring Security:
 
 ```xml
