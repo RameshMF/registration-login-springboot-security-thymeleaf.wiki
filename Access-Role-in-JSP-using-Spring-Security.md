@@ -95,3 +95,10 @@ Furthermore, we can check if an authenticated user has specific roles:
     Manage Users
 </sec:authorize>
 ```
+## Display Logged in User in JSP
+We can use the authentication tag to display details about the logged in user:
+```
+<sec:authorize access="isAuthenticated()">
+    Welcome Back, <sec:authentication property="name"/>
+</sec:authorize>
+```
