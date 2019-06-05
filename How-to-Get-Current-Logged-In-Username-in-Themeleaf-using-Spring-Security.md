@@ -1,3 +1,5 @@
+In this short article, I show you how to get current logged-in username in themeleaf using Spring Security.
+
 Thymeleaf is a modern, server-side web templating engine, with good integration with the Spring MVC framework. Let’s see how to access the currently authenticated principal in a page with Thymeleaf engine.
 
 # Get Spring Security Principal or User in Thymeleaf
